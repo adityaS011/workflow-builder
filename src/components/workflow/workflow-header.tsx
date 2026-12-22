@@ -23,7 +23,7 @@ const RUN_ICON: Record<RunStatus, React.ReactNode> = {
 }
 
 const RUN_LABEL: Record<RunStatus, string> = {
-  idle: 'Run',
+  idle: 'Simulate workflow',
   running: 'Running…',
   success: 'Success',
   error: 'Failed',

@@ -10,6 +10,7 @@ import { useWorkflowStore } from '@/store/workflow-store'
 import { getNodeMeta } from './node-meta'
 import { getNodeFields } from './node-fields'
 import { NODE_SCHEMAS } from '@/lib/schemas'
+import { VideoGenerator } from './video-generator'
 import { NodeField } from './node-field'
 
 type NodeKind = keyof typeof NODE_SCHEMAS
@@ -43,6 +44,19 @@ export function NodePropertiesPanel() {
   useEffect(() => { reset(defaultValues) }, [selectedNodeId]) // eslint-disable-line react-hooks/exhaustive-deps
 
   if (!selectedNode) return null
+
+  if (selectedNode.type === 'video') {
+    return (
+      <VideoGenerator
+        key={selectedNode.id}
+        initialPrompt={String(selectedNode.data.config?.prompt ?? '')}
+        onSave={(prompt) => updateNode(selectedNode.id, {
+          data: { ...selectedNode.data, config: { ...selectedNode.data.config, prompt } },
+        })}
+        onClose={clearSelection}
+      />
+    )
+  }
 
   const meta = getNodeMeta(selectedNode.type)
   const Icon = meta.Icon

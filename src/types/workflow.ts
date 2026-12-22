@@ -1,4 +1,4 @@
-export type NodeType = 'trigger' | 'llm' | 'transform' | 'condition' | 'http' | 'output'
+export type NodeType = 'trigger' | 'llm' | 'video' | 'transform' | 'condition' | 'http' | 'output'
 
 export interface WorkflowNode {
   id: string

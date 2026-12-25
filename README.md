@@ -220,3 +220,9 @@ See architectural notes in the code comments for extension points.
 ## License
 
 MIT (or whatever you choose)
+
+### Generate a live video
+
+Add **Generate Video** from the AI category and select the node. Enter a prompt, optionally attach a reference image, and provide a billing-enabled Google AI Studio API key. Click **Generate video** to render a 10-second portrait clip with Gemini Omni 1.2 Flash. Keep the panel open to preview and download the MP4. Save prompt persists just the prompt. The server forwards the key to Google for that request and does not store it.
+
+The workflow header simulates graph execution. Live video runs from the node panel and takes its own prompt. To test the integration, use a billing-enabled key and confirm that the returned MP4 plays and downloads.

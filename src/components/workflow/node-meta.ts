@@ -1,4 +1,4 @@
-import { Webhook, Brain, Shuffle, GitBranch, Globe, Send, type LucideIcon } from 'lucide-react'
+import { Webhook, Brain, Video, Shuffle, GitBranch, Globe, Send, type LucideIcon } from 'lucide-react'
 
 export interface NodeMeta {
   Icon: LucideIcon
@@ -28,6 +28,15 @@ const META_MAP: Record<string, NodeMeta> = {
     bg: 'bg-violet-500/5',
     dot: 'bg-violet-400',
     handleColor: '#a78bfa',
+  },
+  video: {
+    Icon: Video,
+    label: 'Video',
+    color: 'text-fuchsia-400',
+    border: 'border-fuchsia-500/30',
+    bg: 'bg-fuchsia-500/5',
+    dot: 'bg-fuchsia-400',
+    handleColor: '#e879f9',
   },
   transform: {
     Icon: Shuffle,

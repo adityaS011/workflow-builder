@@ -1,4 +1,4 @@
-import { Webhook, Brain, Shuffle, GitBranch, Globe, Send, type LucideIcon } from 'lucide-react'
+import { Webhook, Brain, Video, Shuffle, GitBranch, Globe, Send, type LucideIcon } from 'lucide-react'
 
 export interface SidebarNodeTemplate {
   type: string
@@ -28,6 +28,15 @@ export const NODE_TEMPLATES: SidebarNodeTemplate[] = [
     category: 'AI',
     color: 'text-violet-400',
     accent: 'bg-violet-500/10 border-violet-500/20',
+  },
+  {
+    type: 'video',
+    name: 'Generate Video',
+    description: 'Render a clip with Gemini and preview it in Flow AI',
+    Icon: Video,
+    category: 'AI',
+    color: 'text-fuchsia-400',
+    accent: 'bg-fuchsia-500/10 border-fuchsia-500/20',
   },
   {
     type: 'transform',

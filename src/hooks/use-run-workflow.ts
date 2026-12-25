@@ -76,7 +76,7 @@ export function useRunWorkflow() {
 
     setActiveNodeId(null)
     setRunStatus('success')
-    toast.success('Workflow completed', { description: `${sorted.length} steps executed` })
+    toast.success('Simulation completed', { description: `${sorted.length} steps simulated` })
     setTimeout(() => resetRunState(), 3000)
   }, [currentWorkflow, validateWorkflow, setRunStatus, setActiveNodeId, setCompletedNodeIds, setErrorNodeId, resetRunState])
 

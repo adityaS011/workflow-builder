@@ -1,6 +1,6 @@
 import { z } from 'zod'
 
-export const NodeTypeSchema = z.enum(['trigger', 'llm', 'transform', 'condition', 'http', 'output'])
+export const NodeTypeSchema = z.enum(['trigger', 'llm', 'video', 'transform', 'condition', 'http', 'output'])
 
 export const WorkflowNodeSchema = z.object({
   id: z.string().min(1),

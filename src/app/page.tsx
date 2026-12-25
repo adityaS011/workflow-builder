@@ -3,7 +3,8 @@
 import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { toast } from 'sonner'
-import { Plus, Search, Zap, GitBranch, Sparkles } from 'lucide-react'
+import Link from 'next/link'
+import { Plus, Search, Zap, GitBranch, Sparkles, Box } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import { Input } from '@/components/ui/input'
 import { StatsBar } from '@/components/home/stats-bar'
@@ -80,6 +81,11 @@ export default function WorkflowList() {
             <span className="font-semibold text-foreground tracking-tight">FlowAI</span>
           </div>
           <div className="flex items-center gap-2">
+            <Button asChild size="sm" variant="outline" className="gap-1.5">
+              <Link href="/room">
+                <Box className="h-3.5 w-3.5" /> 3D Room
+              </Link>
+            </Button>
             <Button onClick={handleLoadSample} size="sm" variant="outline" className="gap-1.5 border-violet-500/30 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20 hover:text-violet-200">
               <Sparkles className="h-3.5 w-3.5" /> Load Sample
             </Button>
